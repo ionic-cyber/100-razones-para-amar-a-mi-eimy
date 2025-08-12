@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>100 razones para amar a mi eimy</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Comic Sans MS';
+      background-color: #f3a2a2;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .portada {
+      width: 400px;
+      height: 600px;
+      background: repeating-linear-gradient(
+        0deg,
+        #d4ecff,
+        #d4ecff 30px,
+        #ffffff 30px,
+        #ffffff 60px
+      );
+      border: 10px solid #fa0303;
+      border-left: 60px solid #fa0303;
+      border-radius: 20px;
+      position: relative;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+      padding: 20px;
+      cursor: pointer;
+    }
+    .titulo {
+      font-size: 2.5em;
+      color: #ff80aa;
+      font-weight: bold;
+      text-align: center;
+      letter-spacing: 4px;
+      margin-top: 10px;
+    }
+    .titulo span {
+      display: inline-block;
+      background-color: #ffe4f0;
+      border-radius: 10px;
+      padding: 5px 10px;
+      margin: 0 3px;
+      transform: rotate(-5deg);
+    }
+    .imagen {
+      width: 100px;
+      margin: 15px auto;
+      display: block;
+    }
+    .etiqueta {
+      width: 80%;
+      height: 50px;
+      margin: 20px auto;
+      border: 2px solid rgb(168, 115, 121);
+      border-radius: 10px;
+      background-color: white;
+      line-height: 50px;
+      font-size: 1.1em;
+      color: #ff66aa;
+      text-align: center;
+    }
+    .decoracion {
+      position: absolute;
+      font-size: 2em;
+    }
+    .corazon {
+      color: #fd0505;
+    }
+    .estrella {
+      color: #f8f404;
+    }
+    .inferior {
+      position: absolute;
+      bottom: 20px;
+      right: 30px;
+      font-size: 0.9em;
+      color: #f199c9;
+    }
+    #paginaInterior {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: #ffffff;
+      z-index: 10;
+      display: none;
+      justify-content: center;
+      align-items: center;
+    }
+    .cuaderno-abierto {
+      display: flex;
+      width: 800px;
+      height: 600px;
+      box-shadow: 0px 20px 30px rgba(0,0,0,0.2);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .hoja {
+      width: 400px;
+      height: 600px;
+      background: repeating-linear-gradient(
+        to bottom,
+        #fff,
+        #fff 25px,
+        #ffc0cb4d 25px,
+        #ffc0cb4d 26px
+      );
+      border-left: 8px solid #ffb6d9;
+      border-right: 8px solid #ffb6d9;
+      padding: 30px;
+      font-size: 1em;
+      color: #555;
+      overflow-y: auto;
+    }
+    .hoja h2 {
+      color: #ff69b4;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+    .cerrar {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      background-color: white;
+      color: #ff69b4;
+      border: 2px solid pink;
+      border-radius: 10px;
+      padding: 8px 16px;
+      font-size: 1em;
+      cursor: pointer;
+      z-index: 20;
+    }
+    @media (max-width: 850px) {
+      .cuaderno-abierto {
+        flex-direction: column;
+        width: 90%;
+        height: auto;
+      }
+      .hoja {
+        width: 100%;
+        height: 400px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="portada" id="portada" onclick="abrirCuaderno()">
+    <div class="titulo">
+      <span>1</span><span>0</span><span>0</span><span>♥</span> RAZONES PARA AMARTE EIMY
+    </div>
+    <img class="imagen" src="https://i.pinimg.com/originals/7d/84/a1/7d84a1c0dfe744546667d9960a60d604.png" alt="Peluche Kawaii">
+    <div class="etiqueta">PARA: MI YELI</div>
+    <div class="decoracion corazon" style="top: 20px; left: 80px;">❤</div>
+    <div class="decoracion estrella" style="top: 50px; right: 50px;">★</div>
+    <div class="decoracion estrella" style="bottom: 80px; left: 40px;">★</div>
+    <div class="inferior">CON AMOR: DANIEL</div>
+  </div>
+  <div id="paginaInterior">
+    <button class="cerrar" onclick="cerrarCuaderno()">🌷 Cerrar</button>
+  <div class="cuaderno-abierto">
+  <div class="hoja">
+    <h2>✧ 100 razones para amarte ✧</h2>
+    <p> 1. Por la paz que me das.
+
+2. Por la forma en que me miras.
+
+
+3. Por tu risa que me salva.
+
+4. Por cómo dices mi nombre.
+
+5. Por tu honestidad.
+
+6. Por tu forma de abrazar.
+
+7. Por tu paciencia conmigo.
+
+8. Por tu voz en mis días grises.
+
+9. Por tu forma de escucharme.
+
+10. Por la calma que transmites.
+
+11. Por tu luz en la oscuridad.
+
+12. Por cómo me entiendes sin palabras.
+
+13. Por tu fuerza en momentos difíciles.
+
+14. Por tus locuras que me contagian.
+
+15. Por tu ternura inesperada.
+
+16. Por tu valentía.
+
+17. Por tus gestos pequeños.
+
+18. Por tu empatía.
+
+19. Por tu forma de amar.
+
+20. Por la forma en que cuidas a los demás.
+
+21. Por tu sencillez.
+
+22. Por tu autenticidad.
+
+23. Por tu capacidad de perdonar.
+
+24. Por cómo haces que todo sea especial.
+
+25. Por tus ocurrencias. </p>
+  </div>
+  <div class="hoja"> 
+     
+    <p>26. Por tu fe en mí.
+
+27. Por tus silencios que hablan.
+
+28. Por tu sentido del humor.
+
+29. Por tu forma de inspirar.
+
+30. Por tu dulzura.
+
+31. Por tu forma de soñar.
+
+32. Por cómo caminas.
+
+33. Por tu mirada que me atrapa.
+
+34. Por tu calor cuando me abrazas.
+
+35. Por tu forma de sorprenderme.
+
+36. Por cómo me motivas.
+
+37. Por tu fuerza interior.
+
+38. Por tu nobleza.
+
+39. Por tus imperfecciones perfectas.
+
+40. Por tu forma de pensar.
+
+41. Por tu creatividad.
+
+42. Por cómo me haces sentir único.
+
+43. Por tu apoyo constante.
+
+44. Por tu sinceridad.
+
+45. Por cómo me haces reír sin esfuerzo.
+
+46. Por tu capacidad de alegrar cualquier lugar.
+
+47. Por tu curiosidad por el mundo.
+
+48. Por tu perseverancia.
+
+49. Por tu forma de decir “te quiero”.
+
+50. Por cómo respetas mis silencios.
+  
+    <p>51. Por tu compañía.
+
+52. Por cómo me haces sentir en casa.
+
+53. Por tu generosidad.
+
+54. Por tu forma de ver lo bueno en todo.
+
+55. Por tu manera de dar sin esperar nada.
+
+56. Por tu forma de cuidarte y cuidarme.
+
+57. Por tu fortaleza.
+
+58. Por tu lealtad.
+
+59. Por tu paciencia con mis defectos.
+
+60. Por cómo me recuerdas lo importante.
+
+61. Por tu forma de confiar en mí.
+
+62. Por tu forma de enseñarme.
+
+63. Por cómo me haces crecer.
+
+64. Por tu tiempo.
+
+65. Por tus detalles inesperados.
+
+66. Por tu humildad.
+
+67. Por tu respeto.
+
+68. Por cómo me miras cuando no hablo.
+
+69. Por tu forma de hacerme sentir amado.
+
+70. Por tu fe en nosotros.
+
+71. Por tu capacidad de sanar heridas.
+
+72. Por tu alegría contagiosa.
+
+73. Por tu calma en el caos.
+
+74. Por tu espontaneidad.
+
+75. Por tu manera de hacer magia con lo simple.
+
+76. Por cómo transformas mi día.
+
+77. Por tu luz propia.
+
+78.Por tu energía.
+
+79. Por tu ternura al hablar.
+
+80. Por tu forma de motivarme a ser mejor.
+
+81. Por tu manera de estar, incluso en la distancia.
+
+82. Por tus palabras sinceras.
+
+83. Por tu forma de celebrar mis logros.
+
+84. Por tu amor sin condiciones.
+
+85. Por tu manera de tocar mi corazón.
+
+86. Por cómo me devuelves la fe en el amor.
+
+87. Por tu capacidad de hacerme olvidar el dolor.
+
+88. Por tu alegría por mis alegrías.
+
+89. Por tu fuerza para seguir adelante.
+
+90. Por cómo haces que valga la pena esperar.
+
+91. Por tu forma de compartir todo.
+
+92. Por tu simple existencia.
+
+93. Por tu manera de hacerme sentir suficiente.
+
+94. Por cómo haces que el tiempo vuele.
+
+95. Por tu mirada de complicidad.
+
+96. Por cómo conviertes cualquier día en especial.
+
+97. Por tu capacidad de hacerme sentir afortunado.
+
+98. Por tu forma de hacerme sentir amado en todo momento.
+
+99. Por cómo eres tú, sin cambiar por nadie.
+
+100. Porque simplemente eres mi persona favorita.
+
+
+  </div>
+</div>
+  <script>
+    function abrirCuaderno() {
+      document.getElementById('portada').style.display = 'none';
+      document.getElementById('paginaInterior').style.display = 'flex';
+    }
+    function cerrarCuaderno() {
+      document.getElementById('paginaInterior').style.display = 'none';
+      document.getElementById('portada').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
